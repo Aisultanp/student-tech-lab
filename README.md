@@ -17,11 +17,11 @@ The previous version is not included; ordinary Git history still preserves previ
 ## Content inventory
 - 5 informational articles
 - 3 PR/promotional concepts
-- 3 playable silent original AI-assisted educational motion-graphic videos (not recordings of the student or gameplay)
+- 3 original student screen recordings with enhanced original audio (player profile, match history and Zeus demo)
 - 2 multimedia storytelling products
 - 2 original visual products (downloadable PNGs)
 
-The videos replace the unavailable first-person gameplay montage with an educational map-awareness explainer. The student should review and personalize the materials and may record their own narration or gameplay before academic submission. No actual reach, views or feedback are claimed. External hero images are credited to Valve and require an internet connection; all videos, text, and visual posters are included locally.
+The three videos and achievement photograph were provided by the student. The photograph documents a past top 0.5% achievement. No actual reach, views or feedback are claimed. External hero images are credited to Valve and require an internet connection; all videos, text, and visual posters are included locally.
 
 ## Sources
 - https://www.dota2.com/
