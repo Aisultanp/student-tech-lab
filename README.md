@@ -28,3 +28,7 @@ The three videos and achievement photograph were provided by the student. The ph
 - https://www.dota2.com/heroes
 - https://www.dota2.com/hero/invoker/
 - https://store.steampowered.com/app/570/Dota_2/
+
+
+## Languages
+English is the default at the site root; Russian is available at /ru/. Every publication has a matching language switch. Russian versions share the original recordings and official Valve references. Localized posters are in media/.
